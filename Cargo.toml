@@ -1,0 +1,9 @@
+[package]
+name = "e2e-sample-rs-12191153"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "A minimal sample crate."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/testgitorg-1/e2e-rs-12191153"
